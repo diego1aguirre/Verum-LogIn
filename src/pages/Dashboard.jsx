@@ -14,7 +14,7 @@ export default function Dashboard() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-50">
       <div className="w-full max-w-md bg-white rounded-2xl shadow-sm border border-gray-200 p-8 text-center">
-        <h1 className="text-3xl font-semibold text-gray-900 mb-2">Welcome to Lana</h1>
+        <h1 className="text-3xl font-semibold text-gray-900 mb-2">Bienvenido a PCR Verum</h1>
         <p className="text-sm text-gray-500 mb-8">
           Logged in as <span className="font-medium text-gray-700">{session?.user?.email}</span>
         </p>
