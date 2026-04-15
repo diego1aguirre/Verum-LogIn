@@ -3,9 +3,9 @@ export default function AuthCard({ title, children }) {
     <div className="min-h-screen flex items-center justify-center bg-gray-50 px-4">
       <div className="w-full max-w-md">
 
-        {/* App name */}
-        <div className="text-center mb-8">
-          <h1 className="text-2xl font-bold text-gray-900 tracking-tight">PCR Verum</h1>
+        {/* Logo */}
+        <div className="flex justify-center mb-8">
+          <img src="https://pcrverum.mx/wp-content/uploads/2021/08/logo.cliente.png" alt="PCR Verum" className="h-12 w-auto" />
         </div>
 
         {/* Card */}
